@@ -63,7 +63,7 @@ App.component.html
 
 Hasilnya
 
-
+![utama](https://user-images.githubusercontent.com/62318055/88702690-dc6fae80-d135-11ea-9568-816b0a43abde.PNG)
 
 2.Kemudian setting file app-routing.module.ts yang digunakan untuk mengatur halaman, untuk aplikasi ini isikan bagian path dan component sesuai dengan halaman yang akan dituju. Halaman yang dituju ini adalah login dan home. Sehingga secara default halaman yang terbuka adalah halaman login. Karena router ini dimasukkan dalam module AppModule maka itu artinya halaman login.component.html akan ditampilkan didalam <router-outlet> yang berada didalam app.component.ts
 
@@ -71,15 +71,14 @@ Hasilnya
 
 Tampilan apabila halaman utama tombol login diklik maka akan diredirect ke halaman login yang berisi username dan password.
 
+![login](https://user-images.githubusercontent.com/62318055/88702676-d8dc2780-d135-11ea-969a-ec409a21807a.PNG)
 
 Apabila data yang diisi sesuai dengan function yang telah dibuat yaitu
 Username = ina@is.uad.ac.id
 Password = inanur123
-
-
-
 Maka akan diredirect kehalaman login, tetapi apabali salah akan muncul alert seperti dibawah ini sehingga akan tetap dihalaman login.
 
+![alert](https://user-images.githubusercontent.com/62318055/88702698-ded20880-d135-11ea-9218-eac7c642cc22.PNG)
 
 ### MEMBUAT CRUD APLIKASI TEMPAT-BUKU SEBAGAI HALAMAN HOME
 
@@ -94,7 +93,6 @@ Kode *ngFor="let item of dataBuku" yang ada pada tag list-item akan melakuka
 Kemudian function (click) pada button detail, edit, delete ketika button diklik maka akan muncul tampilan dari detail, edit, dan delete tesebut, perintah tersebut berada di file login.component.ts.
 
 2.Kemudian, membuat tampilan css pada home.component.css
-
 
 ![12](https://user-images.githubusercontent.com/62318055/88699580-bc3df080-d131-11ea-9f92-ab712d324905.png)
 
@@ -114,6 +112,30 @@ ada function simpan () digunakan untuk menyimpan data apablia melalukan penambah
 
 ![16](https://user-images.githubusercontent.com/62318055/88699598-bfd17780-d131-11ea-9078-3b57c039a17b.png)
 
+Hasilnya.
+
+![tambah1](https://user-images.githubusercontent.com/62318055/88702682-daa5eb00-d135-11ea-90f5-8c3aad557f4b.PNG)
+
+![tambah2](https://user-images.githubusercontent.com/62318055/88702684-db3e8180-d135-11ea-92de-dc7c2372b01b.PNG)
+
+Ketika di klik tambah alamat maka tampilannya seperti dibawah ini kemudian isikan datanya lalu klik simpan. Maka data yang di tambah akan muncul ditampilan.
+
+![tambah3](https://user-images.githubusercontent.com/62318055/88702688-dbd71800-d135-11ea-8506-67f9c784e4ba.PNG)
+
+### MEMPERBAHARUI DATA
+
+function dari [click]="edit.buku{item}", ketika klik edit maka akan muncul tampilan yang sama dengan tampilan tambah data setelah data diperbaharui kemudian klik simpan. maka, data yang diperbaharui akan berubah sama dengan database di mysql apabila terdapat perintah edit maka data akan ikut berubah.
+
+
+![home](https://user-images.githubusercontent.com/62318055/88702674-d8439100-d135-11ea-9e9a-6cabff16f07c.PNG)
+
+![edit](https://user-images.githubusercontent.com/62318055/88702662-d4b00a00-d135-11ea-8739-47e45a58dc68.PNG)
+
+![edit2](https://user-images.githubusercontent.com/62318055/88702664-d548a080-d135-11ea-918e-8881b307ee27.PNG)
+
+![edit3](https://user-images.githubusercontent.com/62318055/88702667-d679cd80-d135-11ea-82dd-c83adea0be83.PNG)
+
+
 ### MEMBUAT CRUD APLIKASI RINCI-BUKU  SEBAGAI HALAMAN HOME
 
 1.Membuat tampilan pada file rinci.buku.component.html.
@@ -123,6 +145,12 @@ ada function simpan () digunakan untuk menyimpan data apablia melalukan penambah
 2.Mengupdate tampilan rinci.buku.component.ts
 
 ![19](https://user-images.githubusercontent.com/62318055/88699603-c102a480-d131-11ea-8728-4702ba7be8a7.png)
+
+hasilnya.
+
+![home](https://user-images.githubusercontent.com/62318055/88702674-d8439100-d135-11ea-9e9a-6cabff16f07c.PNG)
+
+![detail](https://user-images.githubusercontent.com/62318055/88702656-d24db000-d135-11ea-835b-07852989cc34.PNG)
 
 ### MEMBUAT CRUD APLIKASI DELETE SEBAGAI HALAMAN HOME
 
@@ -134,6 +162,15 @@ ada function simpan () digunakan untuk menyimpan data apablia melalukan penambah
 
 ![21](https://user-images.githubusercontent.com/62318055/88699609-c2cc6800-d131-11ea-91c4-45ea49437347.png)
 
+hasilnya.
+ketika klik hapus akan ada alert "apakah anda yakin akan menghapusnya !" maka jika dipilih "ya, hapus" data yang dipilih untuk dihapus akan terhapus.ini adalah function dari konfirmasihapus() pada file konfirmasi.conponent.ts.
+
+![home](https://user-images.githubusercontent.com/62318055/88702674-d8439100-d135-11ea-9e9a-6cabff16f07c.PNG)
+
+![hapus](https://user-images.githubusercontent.com/62318055/88702669-d7126400-d135-11ea-9c17-8aa026881d96.PNG)
+
+![hapus1](https://user-images.githubusercontent.com/62318055/88702672-d7aafa80-d135-11ea-9459-c0f853e4cbb2.PNG)
+
 ### MEMBUAT API MENGGUNAKAN ANGULAR DAN CODEIGNITER
 
 1.Memasang httpclient pada appp.module.ts
@@ -144,14 +181,25 @@ ada function simpan () digunakan untuk menyimpan data apablia melalukan penambah
 
 3.Membuat database di mysql atau php.
 
+![5](https://user-images.githubusercontent.com/62318055/88702691-dd084500-d135-11ea-9470-9465c3145a5b.PNG)
+
+![6](https://user-images.githubusercontent.com/62318055/88702695-dda0db80-d135-11ea-897e-45d688101db0.PNG)
 
 4.Setelah itu, menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
 
-
+![7](https://user-images.githubusercontent.com/62318055/88702697-de397200-d135-11ea-9d58-f2d5de0d3723.PNG)
 
 5. Selanjutnya, membuka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
 
 ![23](https://user-images.githubusercontent.com/62318055/88699667-d24bb100-d131-11ea-9d67-7816cf4327dd.png)
 
 Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url http://localhost/ci/index.php/api/data dengan metode GET. Segmen api merupakan nama file pada controller (Api.php) dan segmen data adalah nama fungsi pada class Api. Pola yang sama berlaku untuk metode HTTP POST, PUT, dan DELETE. Lalu, samakan nama tabel di database yang telah dibuat yaitu tabel buku.
+
+
+![ok](https://user-images.githubusercontent.com/62318055/88702678-d974be00-d135-11ea-8467-cd415c78f1d3.PNG)
+![sql](https://user-images.githubusercontent.com/62318055/88702680-d974be00-d135-11ea-89b5-523fbbcc1c49.PNG)
+
+
+
+
 
