@@ -196,10 +196,6 @@ ketika klik hapus akan ada alert "apakah anda yakin akan menghapusnya !" maka ji
 Nama fungsi setelah tanda underscore (_) adalah metode transmisi data via HTTP. Misalnya data_get() maka itu berarti fungsi tersebut dapat diakses melalui url http://localhost/ci/index.php/api/data dengan metode GET. Segmen api merupakan nama file pada controller (Api.php) dan segmen data adalah nama fungsi pada class Api. Pola yang sama berlaku untuk metode HTTP POST, PUT, dan DELETE. Lalu, samakan nama tabel di database yang telah dibuat yaitu tabel buku.
 
 
-![ok](https://user-images.githubusercontent.com/62318055/88702678-d974be00-d135-11ea-8467-cd415c78f1d3.PNG)
-![sql](https://user-images.githubusercontent.com/62318055/88702680-d974be00-d135-11ea-89b5-523fbbcc1c49.PNG)
-
-
 
 
 
